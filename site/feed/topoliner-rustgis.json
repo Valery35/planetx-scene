@@ -1,6 +1,9 @@
 {"ru": "Topoliner для RustGIS", "en": "Topoliner for RustGIS",
  "releases": "https://github.com/Valery35/topoliner-rustgis/releases",
  "entries": [
+  {"date": "2026-12-02", "version": "0.1.2",
+   "ru": "11 инструментов доступны в общей панели RustGIS, добавлен справочник по 76 полям и исправлен учёт режима восстановления при сшивке и группировки по атрибутам при упрощении.",
+   "en": "All 11 tools are available in the shared RustGIS Tools pane, with a reference for 76 fields and fixes for geometry repair during snapping and attribute grouping during simplification."},
   {"date": "2026-11-17", "version": "0.1.1",
    "ru": "Нижняя граница RustGIS поднята до 0.7.0, вкладка и одиннадцать инструментов остались прежними.",
    "en": "The RustGIS lower boundary is raised to 0.7.0, while the ribbon tab and the eleven tools stay the same."},
