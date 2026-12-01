@@ -1,6 +1,9 @@
 {"ru": "Routeliner для RustGIS", "en": "Routeliner for RustGIS",
  "releases": "https://github.com/Valery35/routeliner-rustgis/releases",
  "entries": [
+  {"date": "2026-12-02", "version": "0.2.0",
+   "ru": "Девять инструментов обработки и две команды динамических слоёв, справочник полей QGIS и RustGIS.",
+   "en": "Nine processing tools, two live-layer commands and a QGIS and RustGIS field reference."},
   {"date": "2026-11-16", "version": "0.1.1",
    "ru": "Восемь инструментов модуля на своей вкладке RustGIS 0.6.0, пикетаж с уравнениями, события на маршрутах и продольный профиль.",
    "en": "Eight tools of the plugin in their own RustGIS 0.6.0 tab, chainage with equations, route events and the longitudinal profile."}
