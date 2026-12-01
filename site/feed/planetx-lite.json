@@ -1,6 +1,9 @@
 {"ru": "PlanetX Lite", "en": "PlanetX Lite",
  "releases": "https://github.com/Valery35/planetx-lite/releases",
  "entries": [
+  {"date": "2026-11-30", "version": "0.31.0",
+   "ru": "Радиовидимость в анализе участка, скатные крыши для зданий OpenFreeMap и Overture Maps и обновлённые муниципальные границы СберИндекса.",
+   "en": "Radio visibility in site analysis, pitched roofs for OpenFreeMap and Overture Maps buildings, and updated SberIndex municipal boundaries."},
   {"date": "2026-11-15", "version": "0.30.0",
    "ru": "Многоугольники и линии через меридиан 180 без полос через Берингов пролив, муниципальные образования России, высоты I3S с геоидом.",
    "en": "Polygons and lines across the 180th meridian without bands over the Bering Strait, municipalities of Russia, I3S heights with the geoid."},

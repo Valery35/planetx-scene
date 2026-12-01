@@ -1,6 +1,9 @@
 {"ru": "PlanetX для QGIS", "en": "PlanetX for QGIS",
  "releases": "https://github.com/Valery35/planetx/releases",
  "entries": [
+  {"date": "2026-11-30", "version": "1.46.0",
+   "ru": "Радиовидимость по рельефу и зданиям с учётом первой зоны Френеля, муниципальные границы СберИндекса и отдельный слой зданий Overture Maps.",
+   "en": "Radio visibility over terrain and buildings with first Fresnel zone clearance, SberIndex municipal boundaries, and a separate Overture Maps building layer."},
   {"date": "2026-11-15", "version": "1.44.1",
    "ru": "Многоугольник через меридиан 180 заливается на своём месте, а не через весь глобус.",
    "en": "A polygon across the 180th meridian is filled in its place, not across the whole globe."},

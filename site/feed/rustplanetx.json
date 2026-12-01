@@ -1,6 +1,9 @@
 {"ru": "RustPlanetX", "en": "RustPlanetX",
  "releases": "https://github.com/Valery35/rustplanetx/releases",
  "entries": [
+  {"date": "2026-11-30", "version": "0.7.0",
+   "ru": "Радиовидимость по рельефу и зданиям с выбором частоты, высот антенн и радиуса и картой просвета первой зоны Френеля.",
+   "en": "Radio visibility over terrain and buildings with configurable frequency, antenna heights, and radius, and a first Fresnel zone clearance map."},
   {"date": "2026-11-16", "version": "0.6.2",
    "ru": "Для RustGIS 0.7.0 и новее, у Windows, Linux и macOS свой пакет, каждый меньше 23 МБ.",
    "en": "For RustGIS 0.7.0 and newer, a package of its own for Windows, Linux and macOS, each under 23 MB."},
