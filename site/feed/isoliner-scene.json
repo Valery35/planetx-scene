@@ -1,6 +1,9 @@
 {"ru": "Isoliner Scene", "en": "Isoliner Scene",
  "releases": "https://github.com/Valery35/isoliner-scene/releases",
  "entries": [
+  {"date": "2026-12-06", "version": "0.5.1",
+   "ru": "В комплекте для Windows три учебные сцены и ведомость, по которым можно сравнить положение точки выклинивания и отличить пропущенный анализ от нулевого.",
+   "en": "The Windows package includes three example scenes and a ledger for comparing pinch-out positions and distinguishing a missing assay from a measured zero."},
   {"date": "2026-11-13", "version": "0.4.0",
    "ru": "Окно сцены одно на всю линейку, его открывают и программа, и расширение для RustGIS, систему координат сцены можно выбрать.",
    "en": "One scene window for the whole family, opened by the program and by the RustGIS extension, with a selectable scene coordinate system."},
