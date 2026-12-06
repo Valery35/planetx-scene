@@ -1,6 +1,9 @@
 {"ru": "Isoliner3D для QGIS", "en": "Isoliner3D for QGIS",
  "releases": "https://github.com/Valery35/qgis-isoliner3d/releases",
  "entries": [
+  {"date": "2026-12-06", "version": "1.7.0",
+   "ru": "Отчёт 1.09 учитывает блок с центром на верхней границе уступа и верно рассчитывает выручку при нулевом извлечении.",
+   "en": "Report 1.09 includes a block centred on the upper bench boundary and calculates revenue correctly at zero recovery."},
   {"date": "2026-11-13", "version": "1.5.7",
    "ru": "Замыкание контуров в координатах проекции сравнивается точно, тела по контуру и 3D-плотность считаются верно.",
    "en": "Ring closure in projected coordinates is compared exactly, so bodies from outlines and 3D density compute correctly."},
