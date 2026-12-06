@@ -1,6 +1,9 @@
 {"ru": "Routeliner для RustGIS", "en": "Routeliner for RustGIS",
  "releases": "https://github.com/Valery35/routeliner-rustgis/releases",
  "entries": [
+  {"date": "2026-12-06", "version": "0.2.4",
+   "ru": "Инструмент 5.01 снимает отметки профиля с выбранного канала GeoTIFF и оставляет пустое значение за границей растра.",
+   "en": "Tool 5.01 samples profile elevations from the selected GeoTIFF band and leaves heights empty outside the raster."},
   {"date": "2026-12-02", "version": "0.2.0",
    "ru": "Девять инструментов обработки и две команды динамических слоёв, справочник полей QGIS и RustGIS.",
    "en": "Nine processing tools, two live-layer commands and a QGIS and RustGIS field reference."},
